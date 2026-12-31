@@ -1,7 +1,5 @@
-Topics Covered:
-Regression
-Classification
-Clustering
-PCA
-Feature Engineering
-Model Evaluation
+- Topics Covered:
+- Clustering
+- PCA
+- Feature Engineering
+- Model Evaluation
