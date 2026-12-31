@@ -1,4 +1,6 @@
-- Topics Covered:
+## Topics Covered:##
+- Regression
+- Classification
 - Clustering
 - PCA
 - Feature Engineering
